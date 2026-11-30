@@ -1,3 +1,25 @@
+Nouveautes de la version 2026.11.30.3 :
+
+- Manuel client PDF du module Cout de revient : regenere avec le coefficient applique au cout de revient, la distinction taux de marque (marge / prix de vente) et taux de marge (marge / cout de revient), les charges indirectes en forfait, l'export CSV et la conservation du residuel ; captures du simulateur mises a jour.
+- Publication GitHub : release delta v2026.11.30.3 (assets .bin + manifest + ZIP), mandatory, minVersion 2026.11.23, storeTag v2026.11.30.3.
+- Cache-busting : 2026.11.30.3
+
+Nouveautes de la version 2026.11.30.2 :
+
+- Simulateur du cout de revient : le coefficient multiplicateur est desormais applique au COUT DE REVIENT (plus au cout d'achat seul).
+- Simulateur : distinction claire entre taux de marque (marge / prix de vente) et taux de marge (marge / cout de revient), les deux etant affiches.
+- Charges indirectes : quantite neutralisee en forfait ; le total, la cellule et le CSV affichent la meme valeur.
+- Export CSV du simulateur : genere depuis le calcul (PV HT/TTC calcules, methode, TVA, taux de marque et taux de marge), plus des PV saisis.
+- Application sur article : motif trace SOURCE=SIMULATION, reinitialisation complete des parametres, recherche article sans reedition pendant la saisie.
+- Cout de revient : le residuel d'ajustement manuel survit desormais aux mouvements de stock et est transmis aux nouveaux lots.
+- Notification de mise a jour rouge et obligatoire.
+- Cache-busting : 2026.11.30.2
+
+Nouveautes de la version 2026.11.25.14 :
+
+- Correctif 500 sur la page Utilisateurs : colonne UserLicenses.SendCount ajoutee automatiquement.
+- Cache-busting : 2026.11.25.14
+
 Nouveautes de la version 2026.11.25.5 :
 
 - Correctif : erreur 500 (SqlNullValueException) possible au demarrage/session quand une colonne utilisateur est NULL ; middleware licence/session rendu tolerant.
