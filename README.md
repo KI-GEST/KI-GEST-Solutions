@@ -1,3 +1,28 @@
+﻿Nouveautes de la version 2026.12.28.1 :
+
+- Correctif obligatoire : correction de la boucle de reconnexion apres login (garde session/login desynchronise).
+- Securite session navigateur : localStorage vide, session conservee uniquement dans l'onglet (sessionStorage) ; fermeture onglet/navigateur = reconnexion requise.
+- Publication GitHub : release delta v2026.12.28.1 (assets .bin + manifest + ZIP), mandatory, minVersion 2026.12.24.1, storeTag v2026.12.28.1.
+- Cache-busting : 2026.12.28.1
+
+Nouveautes de la version 2026.12.26.1 :
+
+- Bon de livraison vente : le champ « Nom chauffeur » est un combo listant les transporteurs, avec l'option « + Ajouter un chauffeur » pour saisir un nom libre ; la selection charge automatiquement Matricule voiture, Destination et Frais livraison ; l'impression affiche Nom, Matricule et Destination.
+- Parametres > Transporteurs : ajout du champ Destination pour les chauffeurs recurrents.
+- Nouveaux champs SQL (DDL idempotent) : Documents.NomChauffeurLivraison, Documents.MatriculeVoitureLivraison, Documents.DestinationLivraison, Transporteurs.Destination ; schema complet et script rejouable Database\KI-GEST-schema-update.sql regeneres.
+- Parametres > Numerotation : ajout du compteur « Code article » (prefixe ART-, format {prefixe}{compteur:0000}) calibre sur le dernier code article de la base (ex. ART-0031 -> ART-0032), avec pre-remplissage automatique du code lors de la creation d'un article et recalage apres enregistrement/import.
+- Publication GitHub : release delta v2026.12.26.1 (assets .bin + manifest + ZIP), facultative, minVersion 2026.12.24.1, storeTag v2026.12.26.1.
+- Cache-busting : 2026.12.26.1
+
+Nouveautes de la version 2026.12.24.1 :
+
+- Facture client : suppression du bouton « Modifier » ; ajout d'une colonne « Reglement » affichant « Regle » (vert) ou « Non regle » (rouge) selon les encaissements reellement affectes.
+- Facture client : mise en page du repertoire corrigee (9 colonnes alignees, colonne Reglement a la place des Actions vides).
+- Bon de livraison vente : filtre « Facturation » et coloriage du statut (Facturee en vert, Non facturee en rouge).
+- Session : limite dure portee a 30 jours, fenetre glissante a 7 jours et reemission du cookie toutes les 48h.
+- Correctif de compilation de Program.cs (accolade en trop en fin de fichier et restauration de l'endpoint de consultation des factures clients).
+- Mise a jour : notification facultative (non obligatoire).
+- Cache-busting : 2026.12.24.1
 Nouveautes de la version 2026.11.30.3 :
 
 - Manuel client PDF du module Cout de revient : regenere avec le coefficient applique au cout de revient, la distinction taux de marque (marge / prix de vente) et taux de marge (marge / cout de revient), les charges indirectes en forfait, l'export CSV et la conservation du residuel ; captures du simulateur mises a jour.
@@ -357,3 +382,4 @@ TEJ : exports XML Annulatif et Modificatif (arrete du 10/05/2024) avec bouton Ma
 TEJ : fichier XML avec en-tete UTF-8 corrigee et timbre fiscal place selon le schema officiel (plus de refus plateforme)
 TEJ : type "Acquisition fonds de commerce" declarable (code RS6_000001)
 Fournisseur : categorie personne physique (PP) detectee automatiquement via la CIN
+
